@@ -1,0 +1,1 @@
+Spavaću kad umrem.
